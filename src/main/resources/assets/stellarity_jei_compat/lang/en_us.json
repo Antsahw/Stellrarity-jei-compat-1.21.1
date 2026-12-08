@@ -1,0 +1,11 @@
+{
+  "stellarity_jei_compat.category.cauldron": "Cauldron Crafting",
+  "stellarity_jei_compat.category.altar": "Altar of the Accursed",
+  "stellarity_jei_compat.category.consecration": "Consecration",
+  "stellarity_jei_compat.cauldron.breath": "Uses %s of 7 Dragon's Breath charges",
+  "stellarity_jei_compat.altar.how": "Drop the items on the activated Altar and strike it with the Dragonblade",
+  "stellarity_jei_compat.altar.keeps": "Keeps enchantments and trims",
+  "stellarity_jei_compat.consecration.how": "Toss into a Water Cauldron consecrated with Starlight Soot",
+  "itemGroup.stellarity_jei_compat": "Stellarity",
+  "stellarity_jei_compat.alias": "Stellarity"
+}

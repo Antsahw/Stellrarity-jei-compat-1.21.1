@@ -1,0 +1,10506 @@
+{
+ "items": {
+  "loot:items/altar_of_light": {
+   "base": "minecraft:chiseled_quartz_block",
+   "loot": "stellarity:items/altar_of_light",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.altar_of_light",
+    "f": "Altar of The Sacred",
+    "c": "#FFD655"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.altar_of_light.description.1",
+      "f": "Can be placed anywhere at any time",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.altar_of_light.description.2",
+      "f": "Sacrifice minerals for long-lasting buffs",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.altar_of_light.description.3",
+      "f": "Sacrificing %s will be",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.altar_of_light.description.4",
+      "f": "considered a blasphemy and shouldn't be done",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.altar_of_light.flavor_text",
+      "f": "'Not to be confused with Altar of The Accursed'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/ancient_wooden_sword": {
+   "base": "minecraft:wooden_sword",
+   "loot": "stellarity:items/ancient_wooden_sword",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.weapons.ancient_wooden_sword",
+    "f": "Ancient Wooden Sword",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.ancient_wooden_sword.flavor_text",
+      "f": "'reject Trails&Tales, embrace Indev'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/call_of_the_void": {
+   "base": "minecraft:bow",
+   "loot": "stellarity:items/call_of_the_void",
+   "cmd": 90002,
+   "name": {
+    "k": "stellarity.items.weapons.call_of_the_void",
+    "f": "Call of The Void",
+    "c": "dark_purple"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.call_of_the_void.description.1",
+      "f": "Shoots Void Arrows, which reduce",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.call_of_the_void.description.2",
+      "f": "enemy HP and shatter on impact",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/chorus_dagger": {
+   "base": "minecraft:iron_sword",
+   "loot": "stellarity:items/chorus_dagger",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.weapons.chorus_dagger",
+    "f": "Chorus Dagger",
+    "c": "#A773B2"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.chorus_dagger.description.1",
+      "f": "Sneak to warp to a nearby enemy,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.chorus_dagger.description.2",
+      "f": "dealing damage and speeding you up",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "clockwork_crossbow": {
+   "base": "minecraft:crossbow",
+   "loot": "stellarity:items/clockwork_crossbow",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "clockwork_crossbow"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.clockwork_crossbow",
+    "f": "Clockwork Crossbow",
+    "c": "#873600",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.clockwork_crossbow.description.1",
+      "f": "Shoots incredibly fast",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.clockwork_crossbow.description.2",
+      "f": "but with reduced damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.clockwork_crossbow.description.3",
+      "f": "Chance to save ammunition, increases",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.clockwork_crossbow.description.4",
+      "f": "with Quick Charge enchantment",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.clockwork_crossbow.flavor_text",
+      "f": "'i'm not using auto!'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "cursed_tome": {
+   "base": "minecraft:written_book",
+   "loot": "stellarity:items/cursed_tome",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "cursed_tome"
+   },
+   "name": {
+    "k": "stellarity.items.cursed_tome",
+    "f": "Endonomicon",
+    "c": "#FFD655"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.cursed_tome.description.1",
+      "f": "Contains all the information",
+      "i": false,
+      "c": "#BB6BDE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.cursed_tome.description.2",
+      "f": "about Stellarity items",
+      "i": false,
+      "c": "#BB6BDE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.cursed_tome.description.flavor_text",
+      "f": "'Your miniature wiki!'",
+      "i": true,
+      "c": "#BB6BDE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "book.byAuthor",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "k": "book.generation.3",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "dragonblade": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/dragonblade",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "dragonblade"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.dragonblade",
+    "f": "Dragonblade",
+    "c": "#CD6AFF",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.dragonblade.description",
+      "f": "A fearsome sword with an otherwordly punch!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.dragonblade.flavor_text",
+      "f": "'It came from the edge of The End'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.dragonblade.tip",
+      "f": "ᴛɪᴘ: ᴘᴜɴᴄʜ ᴛʜᴇᴍ ɪɴᴛᴏ ᴡᴀʟʟs",
+      "i": true,
+      "c": "#727272"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/excalibur": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/excalibur",
+   "cmd": 90009,
+   "name": {
+    "k": "stellarity.items.weapons.excalibur",
+    "f": "Excalibur"
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.excalibur.description",
+      "f": "Holy energy will arc between targets",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "frigid_harvester": {
+   "base": "minecraft:diamond_sword",
+   "loot": "stellarity:items/frigid_harvester",
+   "cmd": 90031,
+   "data": {
+    "stellarity.special_item": "frigid_harvester",
+    "stellarity.aery_sword": {
+     "damage": 0,
+     "abilities": []
+    }
+   },
+   "name": {
+    "k": "stellarity.items.weapons.frigid_harvester",
+    "f": "Frigid Harvester",
+    "c": "#4BC6FF"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.frigid_harvester.description.1",
+      "f": "Imbues itself with souls of slain enemies,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.frigid_harvester.description.2",
+      "f": "permanently increasing its damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.frigid_harvester.description.3",
+      "f": "Killing some mobs after reaching certain damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.frigid_harvester.description.4",
+      "f": "tresholds unlocks passive abilities",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.frigid_harvester.description.5",
+      "f": "The more souls it absorbs, the less damage it gets",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Developer Item -",
+      "i": false,
+      "c": "#BA02D7"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "kaleidoscope": {
+   "base": "minecraft:netherite_axe",
+   "loot": "stellarity:items/kaleidoscope",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "kaleidoscope"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.kaleidoscope",
+    "f": "Kaleidoscope",
+    "c": "#FFCF37",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.kaleidoscope.description.1",
+      "f": "Channels power from the core of the sun",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.kaleidoscope.description.2",
+      "f": "Strike enemies to release stored energy",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.kaleidoscope.description.3",
+      "f": "all at once in a powerful discharge",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "pandoras_barrel": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/pandoras_barrel",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "pandoras_barrel"
+   },
+   "name": {
+    "k": "stellarity.items.pandoras_barrel",
+    "f": "Pandora's Barrel",
+    "c": "#934C00",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.pandoras_barrel.description",
+      "f": "You never know what's inside!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.pandoras_barrel.flavor_text",
+      "f": "'...unless you check the wiki'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "phantom_item_frame": {
+   "base": "minecraft:item_frame",
+   "loot": "stellarity:items/phantom_item_frame",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "phantom_item_frame"
+   },
+   "name": {
+    "k": "stellarity.items.phantom_item_frame",
+    "f": "Phantom Item Frame",
+    "c": "yellow",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "t": "",
+      "i": false
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.phantom_item_frame.description",
+      "f": "Turns invisible when an item is put inside",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "prismatic_pearl": {
+   "base": "minecraft:ender_pearl",
+   "loot": "stellarity:items/prismatic_pearl",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "prismatic_pearl"
+   },
+   "name": {
+    "k": "stellarity.items.prismatic_pearl",
+    "f": "Prismatic Pearl",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "prismatic_punch": {
+   "base": "minecraft:crossbow",
+   "loot": "stellarity:items/prismatic_punch",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "prismatic_punch"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.prismatic_punch",
+    "f": "Prismatic Punch",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismatic_punch.description.1",
+      "f": "Shoots exploding Prismatic Blasts",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismatic_punch.description.2",
+      "f": "which explode multiple times",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismatic_punch.description.3",
+      "f": "and set mobs on Prismatic Inferno",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "prismember": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/prismember",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "prismember"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.prismember",
+    "f": "Prismember",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismember.description.1",
+      "f": "Sneak to charge up a fiery spin,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismember.description.2",
+      "f": "igniting all nearby mobs and setting",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.prismember.description.3",
+      "f": "them on Prismatic Inferno",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "sandstorm_trident": {
+   "base": "minecraft:trident",
+   "loot": "stellarity:items/sandstorm_trident",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "sandstorm_trident"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.sandstorm_trident",
+    "f": "Sandstorm Trident",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.sandstorm_trident.description",
+      "f": "Creates wind tunnels when thrown",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.sandstorm_trident.flavor_text",
+      "f": "'he didn't want to do a portal gun'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "sharanga": {
+   "base": "minecraft:bow",
+   "loot": "stellarity:items/sharanga",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "sharanga"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.sharanga",
+    "f": "Sharanga",
+    "c": "#FF6B6B",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.sharanga.description.1",
+      "f": "Spectral Arrows travel in a straight",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.sharanga.description.2",
+      "f": "line and deal increased damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "slayer_crossbow": {
+   "base": "minecraft:crossbow",
+   "loot": "stellarity:items/slayer_crossbow",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "slayer_crossbow"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.slayer_crossbow",
+    "f": "Slayer Crossbow",
+    "c": "gold",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.slayer_crossbow.description.1",
+      "f": "Shoots highly damaging energy bolts",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.slayer_crossbow.description.2",
+      "f": "with infinite pierce, but limited range",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "spectral_fury": {
+   "base": "minecraft:bow",
+   "loot": "stellarity:items/spectral_fury",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "spectral_fury"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.spectral_fury",
+    "f": "Spectral Fury",
+    "c": "#BDF1FF",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spectral_fury.description.1",
+      "f": "Overcharged shots convert",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spectral_fury.description.2",
+      "f": "Spectral Arrows into wisps",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spectral_fury.description.3",
+      "f": "which seek out and attack mobs",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "starless_scythe": {
+   "base": "minecraft:netherite_hoe",
+   "loot": "stellarity:items/starless_scythe",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "starless_scythe"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.starless_scythe",
+    "f": "Starless Scythe",
+    "c": "#FFD70C",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.starless_scythe.description.1",
+      "f": "Part of dealt damage is converted into healing",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.starless_scythe.description.2",
+      "f": "Can damage multiple mobs in one swing",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "stellar_striker": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/stellar_striker",
+   "cmd": 90007,
+   "data": {
+    "stellarity.special_item": "stellar_striker"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.stellar_striker",
+    "f": "Stellar Striker",
+    "c": "#FFF593",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.stellar_striker.description.1",
+      "f": "Attack or kill mobs to collect stars",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.stellar_striker.description.2",
+      "f": "Sneak and attack to send the stars flying",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.stellar_striker.description.3",
+      "f": "all at once to deal high burst damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Developer Item -",
+      "i": false,
+      "c": "#BA02D7"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "tamaris": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/tamaris",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "tamaris"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.tamaris",
+    "f": "Tamaris",
+    "c": "#9936D6",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.tamaris.description.1",
+      "f": "Sneak to instantly kill",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.tamaris.description.2",
+      "f": "a nearby enemy with low health",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.tamaris.flavor_text",
+      "f": "'Property of Captain Charo'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Developer Item -",
+      "i": false,
+      "c": "#BA02D7"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "spirit_dagger": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/the_beginning_and_the_end",
+   "cmd": 90005,
+   "data": {
+    "stellarity.special_item": "spirit_dagger"
+   },
+   "name": {
+    "k": "stellarity.items.weapons.spirit_dagger.1",
+    "f": "The Beginning",
+    "c": "#F5DC68",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spirit_dagger.description.1",
+      "f": "Attracts Spirits on attacks",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spirit_dagger.description.2",
+      "f": "Hold %s in the other hand and look",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spirit_dagger.description.3",
+      "f": "at them to teleport to their location,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spirit_dagger.description.4",
+      "f": "damaging all mobs and gaining a short buff",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.weapons.spirit_dagger.flavor_text",
+      "f": "'RIP Spirit Daggers [*]'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Developer Item -",
+      "i": false,
+      "c": "#BA02D7"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/explorer_maps/chapel_of_light": {
+   "base": "minecraft:map",
+   "loot": "stellarity:items/explorer_maps/chapel_of_light",
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/explorer_maps/end_city": {
+   "base": "minecraft:map",
+   "loot": "stellarity:items/explorer_maps/end_city",
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/explorer_maps/village": {
+   "base": "minecraft:map",
+   "loot": "stellarity:items/explorer_maps/village",
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_petal": {
+   "base": "minecraft:popped_chorus_fruit",
+   "loot": "stellarity:items/materials/chorus_petal",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_petal"
+   },
+   "name": {
+    "k": "stellarity.items.materials.chorus_petal",
+    "f": "Chorus Petal",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "t": "",
+      "i": false
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.chorus_petal.flavor_text",
+      "f": "'Soft and delicate'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_plating": {
+   "base": "minecraft:iron_ingot",
+   "loot": "stellarity:items/materials/chorus_plating",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "chorus_plating"
+   },
+   "name": {
+    "k": "stellarity.items.materials.chorus_plating",
+    "f": "Chorus Plating",
+    "c": "#A372C3",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.upgrade",
+      "f": "Used to reinforce Netherite Armor",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/materials/empty_enchanted_book": {
+   "base": "minecraft:enchanted_book",
+   "loot": "stellarity:items/materials/empty_enchanted_book",
+   "name": {
+    "k": "item.minecraft.enchanted_book",
+    "c": "red"
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.empty_enchanted_book.description.1",
+      "f": "It doesn't carry any enchantments",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.empty_enchanted_book.description.2",
+      "f": "It wiggles in the direction of a",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.empty_enchanted_book.description.3",
+      "f": "large opening in one of the pillars",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.empty_enchanted_book.description.4",
+      "f": "It wants to be thrown on top",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.empty_enchanted_book.description.5",
+      "f": "of what's inside of it",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "enderite_shard": {
+   "base": "minecraft:amethyst_shard",
+   "loot": "stellarity:items/materials/enderite_shard",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "enderite_shard"
+   },
+   "name": {
+    "k": "stellarity.items.materials.enderite_shard",
+    "f": "Enderite Shard"
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.enderite_shard.description",
+      "f": "Contains a fraction of the unknown",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "enderite_smithing_template": {
+   "base": "minecraft:jigsaw",
+   "loot": "stellarity:items/materials/enderite_smithing_template",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "enderite_smithing_template"
+   },
+   "name": {
+    "k": "stellarity.items.materials.enderite_smithing_template",
+    "f": "Smithing Template",
+    "c": "light_purple",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.upgrade",
+      "f": "Enderite Upgrade",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "item.minecraft.smithing_template.applies_to",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.applies_to",
+      "f": "Netherite Equipment",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.description",
+      "f": "Only usable at the Altar of The Accursed",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "item.minecraft.smithing_template.ingredients",
+      "i": false,
+      "c": "gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.ingredients",
+      "f": "%1$s %2$s",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.ingredients",
+      "f": "%1$s %2$s",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.ingredients",
+      "f": "%1$s %2$s",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "stellarity.items.materials.enderite_smithing_template.ingredients",
+      "f": "%1$s %2$s",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hallowed_ingot": {
+   "base": "minecraft:iron_ingot",
+   "loot": "stellarity:items/materials/hallowed_ingot",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "hallowed_ingot"
+   },
+   "name": {
+    "k": "stellarity.items.materials.hallowed_ingot",
+    "f": "Hallowed Ingot",
+    "c": "#D9E3ED",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "sand_rune": {
+   "base": "minecraft:jigsaw",
+   "loot": "stellarity:items/materials/sand_rune",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "sand_rune"
+   },
+   "name": {
+    "k": "stellarity.items.materials.sand_rune",
+    "f": "Sand Rune"
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "starlight_soot": {
+   "base": "minecraft:glowstone_dust",
+   "loot": "stellarity:items/materials/starlight_soot",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "starlight_soot"
+   },
+   "name": {
+    "k": "stellarity.items.materials.starlight_soot",
+    "f": "Starlight Soot"
+   },
+   "rarity": "common",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.starlight_soot.description.1",
+      "f": "Toss it into a Cauldron with water",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.starlight_soot.description.2",
+      "f": "to allow for temporary item transmutation",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.starlight_soot.flavor_text",
+      "f": "'May contain Fairy'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/materials/keys/gilded_purpur": {
+   "base": "minecraft:ominous_trial_key",
+   "loot": "stellarity:items/materials/keys/gilded_purpur",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.materials.keys.gilded_purpur",
+    "f": "Gilded Purpur Key"
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.keys.gilded_purpur.description",
+      "f": "Opens Ominous Vaults in End Cities",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/materials/keys/purpur": {
+   "base": "minecraft:trial_key",
+   "loot": "stellarity:items/materials/keys/purpur",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.materials.keys.purpur",
+    "f": "Purpur Key"
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.keys.purpur.description",
+      "f": "Opens Vaults in End Cities",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/materials/keys/winged": {
+   "base": "minecraft:ominous_trial_key",
+   "loot": "stellarity:items/materials/keys/winged",
+   "cmd": 90001,
+   "name": {
+    "k": "stellarity.items.materials.keys.winged",
+    "f": "Winged Key"
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.materials.keys.winged.description",
+      "f": "Opens the Elytra Vault on End Ships",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/music_disc/deviants_light_music_box": {
+   "base": "minecraft:music_disc_otherside",
+   "loot": "stellarity:items/music_disc/deviants_light_music_box",
+   "cmd": 90000,
+   "lore": [
+    [
+     {
+      "k": "stellarity.music_disc.requires_addon",
+      "f": "ʀᴇᴏ̨ᴜɪʀᴇs ᴍᴜsɪᴄ ᴀᴅᴅᴏɴ",
+      "i": false,
+      "c": "dark_gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/music_disc/fires_of_hokkai": {
+   "base": "minecraft:music_disc_otherside",
+   "loot": "stellarity:items/music_disc/fires_of_hokkai",
+   "cmd": 90001,
+   "lore": [
+    [
+     {
+      "k": "stellarity.music_disc.requires_addon",
+      "f": "ʀᴇᴏ̨ᴜɪʀᴇs ᴍᴜsɪᴄ ᴀᴅᴅᴏɴ",
+      "i": false,
+      "c": "dark_gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/music_disc/precipice_stereo": {
+   "base": "minecraft:music_disc_precipice",
+   "loot": "stellarity:items/music_disc/precipice_stereo",
+   "cmd": 90000,
+   "lore": [
+    [
+     {
+      "k": "stellarity.music_disc.requires_addon",
+      "f": "ʀᴇᴏ̨ᴜɪʀᴇs ᴍᴜsɪᴄ ᴀᴅᴅᴏɴ",
+      "i": false,
+      "c": "dark_gray"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "candied_chorus_fruit": {
+   "base": "minecraft:chorus_fruit",
+   "loot": "stellarity:items/food/candied_chorus_fruit",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "candied_chorus_fruit"
+   },
+   "name": {
+    "k": "stellarity.items.food.candied_chorus_fruit",
+    "f": "Candied Chorus Fruit",
+    "c": "white"
+   },
+   "food": {
+    "n": 4,
+    "s": 2.4,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "t": "4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "2.4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.speed",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(0:14)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_juice": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/food/chorus_juice",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "chorus_juice"
+   },
+   "name": {
+    "k": "stellarity.items.food.chorus_juice",
+    "f": "Chorus Juice",
+    "c": "white"
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "t": "'Juu-u-uuuice, lalala lala la'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_pie": {
+   "base": "minecraft:pumpkin_pie",
+   "loot": "stellarity:items/food/chorus_pie",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "chorus_pie"
+   },
+   "name": {
+    "k": "stellarity.items.food.chorus_pie",
+    "f": "Chorus Pie",
+    "c": "white"
+   },
+   "food": {
+    "n": 8,
+    "s": 4.8,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "t": "8",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "4.8",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_stew": {
+   "base": "minecraft:mushroom_stew",
+   "loot": "stellarity:items/food/chorus_stew",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_stew"
+   },
+   "name": {
+    "k": "stellarity.items.food.chorus_stew",
+    "f": "Chorus Stew",
+    "c": "white"
+   },
+   "food": {
+    "n": 6,
+    "s": 7.2,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "t": "6",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "7.2",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "enderman_flesh": {
+   "base": "minecraft:rotten_flesh",
+   "loot": "stellarity:items/food/enderman_flesh",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "enderman_flesh"
+   },
+   "name": {
+    "k": "stellarity.items.food.enderman_flesh",
+    "f": "Enderman Flesh",
+    "c": "white"
+   },
+   "food": {
+    "n": 4,
+    "s": 0.8,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "t": "4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#587653"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "0.8",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "fried_chorus_fruit": {
+   "base": "minecraft:chorus_fruit",
+   "loot": "stellarity:items/food/fried_chorus_fruit",
+   "cmd": 90004,
+   "data": {
+    "stellarity.special_item": "fried_chorus_fruit"
+   },
+   "name": {
+    "k": "stellarity.items.food.fried_chorus_fruit",
+    "f": "Fried Chorus Fruit",
+    "c": "white"
+   },
+   "food": {
+    "n": 7,
+    "s": 11.2,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "t": "7",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "11.2",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "frozen_carpaccio": {
+   "base": "minecraft:cooked_beef",
+   "loot": "stellarity:items/food/frozen_carpaccio",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "frozen_carpaccio"
+   },
+   "name": {
+    "k": "stellarity.items.food.frozen_carpaccio",
+    "f": "Frozen Carpaccio",
+    "c": "white"
+   },
+   "food": {
+    "n": 7,
+    "s": 8.4,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "t": "7",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "8.4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.frozen_carpaccio.usage",
+      "f": "Random positive effect",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "golden_chorus_fruit": {
+   "base": "minecraft:chorus_fruit",
+   "loot": "stellarity:items/food/golden_chorus_fruit",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "golden_chorus_fruit"
+   },
+   "name": {
+    "k": "stellarity.items.food.golden_chorus_fruit",
+    "f": "Golden Chorus Fruit",
+    "c": "#55FFFF",
+    "i": false
+   },
+   "food": {
+    "n": 6,
+    "s": 14.4,
+    "always": true
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "t": "6",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "14.4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "grilled_enderman_flesh": {
+   "base": "minecraft:cooked_beef",
+   "loot": "stellarity:items/food/grilled_enderman_flesh",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "grilled_enderman_flesh"
+   },
+   "name": {
+    "k": "stellarity.items.food.grilled_enderman_flesh",
+    "f": "Grilled Enderman Flesh",
+    "c": "white"
+   },
+   "food": {
+    "n": 6,
+    "s": 9.6,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "t": "6",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "9.6",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/food/loaf_of_plenty": {
+   "base": "minecraft:bread",
+   "loot": "stellarity:items/food/loaf_of_plenty",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.food.loaf_of_plenty",
+    "f": "Loaf of Plenty"
+   },
+   "food": {
+    "n": 5,
+    "s": 6,
+    "always": true
+   },
+   "rarity": "epic"
+  },
+  "pho": {
+   "base": "minecraft:mushroom_stew",
+   "loot": "stellarity:items/food/pho",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "pho"
+   },
+   "name": {
+    "k": "stellarity.items.food.pho",
+    "f": "Pho",
+    "c": "aqua"
+   },
+   "food": {
+    "n": 13,
+    "s": 20,
+    "always": true
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "t": "13",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "20",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.absorption",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(2:30)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.strength",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(2:30)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.regeneration",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(0:32)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "prismatic_sushi": {
+   "base": "minecraft:tropical_fish",
+   "loot": "stellarity:items/food/prismatic_sushi",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "prismatic_sushi"
+   },
+   "name": {
+    "k": "stellarity.items.food.prismatic_sushi",
+    "f": "Prismatic Sushi",
+    "c": "yellow"
+   },
+   "food": {
+    "n": 4,
+    "s": 2.4,
+    "always": true
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "t": "4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "2.4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.health_boost",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(0:40)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shepherds_pie": {
+   "base": "minecraft:pumpkin_pie",
+   "loot": "stellarity:items/food/shepherds_pie",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "shepherds_pie"
+   },
+   "name": {
+    "k": "stellarity.items.food.shepherds_pie",
+    "f": "Shepherd's Pie"
+   },
+   "food": {
+    "n": 20,
+    "s": 20,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "t": "20",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "20",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.instant_health",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "potion.potency.2",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "effect.minecraft.regeneration",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "potion.potency.1",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(1:04)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.food.shepherds_pie.flavor_text",
+      "f": "'Feast fit for a king!'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_body": {
+   "base": "minecraft:chorus_fruit",
+   "loot": "stellarity:items/food/shulker_body",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "shulker_body"
+   },
+   "name": {
+    "k": "stellarity.items.food.shulker_body",
+    "f": "Shulker Body",
+    "c": "white"
+   },
+   "food": {
+    "n": 4,
+    "s": 0.8,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "t": "4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#587653"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "0.8",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.food.shulker_body.flavor_text",
+      "f": "'They are kinda like clams'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "sushi": {
+   "base": "minecraft:tropical_fish",
+   "loot": "stellarity:items/food/sushi",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "sushi"
+   },
+   "name": {
+    "k": "stellarity.items.food.sushi",
+    "f": "Sushi",
+    "c": "white"
+   },
+   "food": {
+    "n": 4,
+    "s": 2.4,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "t": "4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#B88458"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "2.4",
+      "i": false,
+      "c": "#EEEEEE"
+     },
+     {
+      "t": " 🍖",
+      "i": false,
+      "c": "#FFDE4C"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "cleansing_potato": {
+   "base": "minecraft:baked_potato",
+   "loot": "stellarity:items/food/perm_buffs/cleansing_potato",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "cleansing_potato"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.cleansing_potato",
+    "f": "Cleansing Potato",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.cleansing_potato.increase",
+      "f": "become immune to Poison",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "endurance_brew": {
+   "base": "minecraft:rabbit_stew",
+   "loot": "stellarity:items/food/perm_buffs/endurance_brew",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "endurance_brew"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.endurance_brew",
+    "f": "Endurance Brew",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.endurance_brew.increase",
+      "f": "increase your defense and damage reduction",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.endurance_brew.flavor_text",
+      "f": "'Not to be confused with Berserker Brew'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "energizing_fruit": {
+   "base": "minecraft:chorus_fruit",
+   "loot": "stellarity:items/food/perm_buffs/energizing_fruit",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "energizing_fruit"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.energizing_fruit",
+    "f": "Energizing Fruit",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.energizing_fruit.increase",
+      "f": "increase your movement speed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "fury_berries": {
+   "base": "minecraft:sweet_berries",
+   "loot": "stellarity:items/food/perm_buffs/fury_berries",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "fury_berries"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.fury_berries",
+    "f": "Fury Berries",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.fury_berries.increase",
+      "f": "increase your melee attack speed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "lucky_carrot": {
+   "base": "minecraft:golden_carrot",
+   "loot": "stellarity:items/food/perm_buffs/lucky_carrot",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "lucky_carrot"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.lucky_carrot",
+    "f": "Lucky Carrot",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.lucky_carrot.increase",
+      "f": "increase your luck",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "miracle_fruit": {
+   "base": "minecraft:apple",
+   "loot": "stellarity:items/food/perm_buffs/miracle_fruit",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "miracle_fruit"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.miracle_fruit",
+    "f": "Miracle Fruit",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.miracle_fruit.increase",
+      "f": "increase your life regeneration",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "rageroot": {
+   "base": "minecraft:beetroot",
+   "loot": "stellarity:items/food/perm_buffs/rageroot",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "rageroot"
+   },
+   "name": {
+    "k": "stellarity.items.perm_buffs.rageroot",
+    "f": "Rageroot",
+    "c": "#F22AD6"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.consume_to",
+      "f": "Consume to permanently",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.perm_buffs.rageroot.increase",
+      "f": "increase your strength",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/food/suspicious_stew/absorption": {
+   "base": "minecraft:suspicious_stew",
+   "loot": "stellarity:items/food/suspicious_stew/absorption"
+  },
+  "loot:items/food/suspicious_stew/levitation": {
+   "base": "minecraft:suspicious_stew",
+   "loot": "stellarity:items/food/suspicious_stew/levitation"
+  },
+  "loot:items/food/suspicious_stew/strength": {
+   "base": "minecraft:suspicious_stew",
+   "loot": "stellarity:items/food/suspicious_stew/strength"
+  },
+  "amethyst_budfish": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/amethyst_budfish",
+   "cmd": 90009,
+   "data": {
+    "stellarity.special_item": "amethyst_budfish"
+   },
+   "name": {
+    "k": "stellarity.items.fish.",
+    "f": "Amethyst Budfish"
+   },
+   "food": {
+    "n": 1,
+    "s": 0.4,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "bubblefish": {
+   "base": "minecraft:pufferfish",
+   "loot": "stellarity:items/food/fish/bubblefish",
+   "cmd": 90008,
+   "data": {
+    "stellarity.special_item": "bubblefish"
+   },
+   "name": {
+    "k": "stellarity.items.fish.bubblefish",
+    "f": "Bubblefish"
+   },
+   "food": {
+    "n": 1,
+    "s": 0.2,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "crimson_tigerfish": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/crimson_tigerfish",
+   "cmd": 90004,
+   "data": {
+    "stellarity.special_item": "crimson_tigerfish"
+   },
+   "name": {
+    "k": "stellarity.items.fish.crimson_tigerfish",
+    "f": "Crimson Tigerfish"
+   },
+   "food": {
+    "n": 2,
+    "s": 0.4,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "crystal_heartfish": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/crystal_heartfish",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "crystal_heartfish"
+   },
+   "name": {
+    "k": "stellarity.items.fish.crystal_heartfish",
+    "f": "Fish of Vitality"
+   },
+   "food": {
+    "n": 0,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.fish.crystal_heartfish.description.1",
+      "f": "Consume to permanently increase",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.fish.crystal_heartfish.description.2",
+      "f": "your maximum health by 1 heart",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.fish.crystal_heartfish.description.3",
+      "f": "Allows for up to 10 extra hearts",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "ender_koi": {
+   "base": "minecraft:tropical_fish",
+   "loot": "stellarity:items/food/fish/ender_koi",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "ender_koi"
+   },
+   "name": {
+    "k": "stellarity.items.fish.ender_koi",
+    "f": "Ender Koi"
+   },
+   "food": {
+    "n": 1,
+    "s": 0.6,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "flarefin_koi": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/flarefin_koi",
+   "cmd": 90010,
+   "data": {
+    "stellarity.special_item": "flarefin_koi"
+   },
+   "name": {
+    "k": "stellarity.items.fish.flarefin_koi",
+    "f": "Flarefin Koi"
+   },
+   "food": {
+    "n": 3,
+    "s": 0.6,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "fleshy_piranha": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/fleshy_piranha",
+   "cmd": 90005,
+   "data": {
+    "stellarity.special_item": "fleshy_piranha"
+   },
+   "name": {
+    "k": "stellarity.items.fish.fleshy_piranha",
+    "f": "Fleshy Piranha"
+   },
+   "food": {
+    "n": 2,
+    "s": 0.4,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "frost_minnow": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/frost_minnow",
+   "cmd": 90006,
+   "data": {
+    "stellarity.special_item": "frost_minnow"
+   },
+   "name": {
+    "k": "stellarity.items.fish.frost_minnow",
+    "f": "Frost Minnow"
+   },
+   "food": {
+    "n": 2,
+    "s": 0.4,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "goosh": {
+   "base": "minecraft:slime_ball",
+   "loot": "stellarity:items/food/fish/goosh",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "goosh"
+   },
+   "name": {
+    "k": "stellarity.items.fish.goosh",
+    "f": "Goosh"
+   },
+   "food": {
+    "n": 1,
+    "s": 0.0,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.food.fish.goosh.description.1",
+      "f": "Can be used in place of",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.food.dish.goosh.description.2",
+      "f": "Slime Balls in recipes",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.food.fish.goosh.flavor_text",
+      "f": "'Yuck...'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "overgrown_cod": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/overgrown_cod",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "overgrown_cod"
+   },
+   "name": {
+    "k": "stellarity.items.fish.overgrown_cod",
+    "f": "Overgrown Cod"
+   },
+   "food": {
+    "n": 3,
+    "s": 0.6,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "potassifish": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/potassifish",
+   "cmd": 90011,
+   "data": {
+    "stellarity.special_item": "potassifish"
+   },
+   "name": {
+    "k": "stellarity.items.fish.potassifish",
+    "f": "Potassifish"
+   },
+   "food": {
+    "n": 1.0,
+    "s": 0.6,
+    "always": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "- Developer Item -",
+      "i": false,
+      "c": "#BA02D7"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "prismite": {
+   "base": "minecraft:cooked_cod",
+   "loot": "stellarity:items/food/fish/prismite",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "prismite"
+   },
+   "name": {
+    "k": "stellarity.items.fish.prismite",
+    "f": "Prismite",
+    "c": "yellow"
+   },
+   "food": {
+    "n": 3,
+    "s": 0.6,
+    "always": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "pufferfish": {
+   "base": "minecraft:pufferfish",
+   "loot": "stellarity:items/food/fish/pufferfish",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "pufferfish"
+   },
+   "name": {
+    "t": "P",
+    "c": "#f9f9f9",
+    "i": false
+   },
+   "food": {
+    "n": 1,
+    "s": 0,
+    "always": true
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "t": "'A highly optimized Paper fork",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "t": "designed for large servers",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "t": "requiring both maximum performance,",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "t": "stability, and \"enterprise\" features.'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "dragon_wings": {
+   "base": "minecraft:elytra",
+   "loot": "stellarity:items/elytra/dragon_wings",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "dragon_wings"
+   },
+   "name": {
+    "k": "stellarity.items.elytra.dragon_wings",
+    "f": "Dragon Wings",
+    "c": "#9936D6",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.dragon_wings.description.1",
+      "f": "Sturdy scales provide decent protection,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.dragon_wings.description.2",
+      "f": "at the cost of flight speed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "empress_wings": {
+   "base": "minecraft:elytra",
+   "loot": "stellarity:items/elytra/empress_wings",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "empress_wings"
+   },
+   "name": {
+    "k": "stellarity.items.elytra.empress_wings",
+    "f": "Empress Wings",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.empress_wings.description.1",
+      "f": "Delicate wings provide excellent",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.empress_wings.description.2",
+      "f": "flight speed and agility",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.empress_wings.flavor_text",
+      "f": "'Yes, their flight trail is rainbow'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "phantom_wings": {
+   "base": "minecraft:elytra",
+   "loot": "stellarity:items/elytra/phantom_wings",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "phantom_wings"
+   },
+   "name": {
+    "k": "stellarity.items.elytra.phantom_wings",
+    "f": "Phantom Wings",
+    "c": "yellow",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.elytra.phantom_wings.description.1",
+      "f": "They leave a lot to wish for...",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/amethyst": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/amethyst",
+   "name": {
+    "k": "stellarity.items.crates.amethyst",
+    "f": "Amethyst Crate",
+    "c": "#B63FFF",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/ender": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/ender",
+   "name": {
+    "k": "stellarity.items.crates.ender",
+    "f": "Ender Crate",
+    "c": "#905A9B",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/frozen": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/frozen",
+   "name": {
+    "k": "stellarity.items.crates.frozen",
+    "f": "Frozen Crate",
+    "c": "#58B6F0",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/hallowed": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/hallowed",
+   "name": {
+    "k": "stellarity.items.crates.hallowed",
+    "f": "Hallowed Crate",
+    "c": "#EA53FF",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/hellfire": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/hellfire",
+   "name": {
+    "k": "stellarity.items.crates.hellfire",
+    "f": "Hellfire Crate",
+    "c": "#E14514",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/hematic": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/hematic",
+   "name": {
+    "k": "stellarity.items.crates.hematic",
+    "f": "Hematic Crate",
+    "c": "#900000",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/crates/prismarine": {
+   "base": "minecraft:barrel",
+   "loot": "stellarity:items/crates/prismarine",
+   "name": {
+    "k": "stellarity.items.crates.prismarine",
+    "f": "Prismarine Crate",
+    "c": "#26C9EA",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.crates.place_down",
+      "f": "Place down and open!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/spawn_eggs/flesh_piglin": {
+   "base": "minecraft:hoglin_spawn_egg",
+   "loot": "stellarity:items/spawn_eggs/flesh_piglin",
+   "name": {
+    "k": "stellarity.items.spawn_eggs.flesh_piglin",
+    "f": "Flesh Piglin Spawn Egg"
+   },
+   "rarity": "common"
+  },
+  "loot:items/spawn_eggs/voided_skeleton": {
+   "base": "minecraft:ender_dragon_spawn_egg",
+   "loot": "stellarity:items/spawn_eggs/voided_skeleton",
+   "name": {
+    "k": "stellarity.items.spawn_eggs.voided_skeleton",
+    "f": "Voided Skeleton Spawn Egg"
+   },
+   "rarity": "common"
+  },
+  "loot:items/spawn_eggs/voided_slime": {
+   "base": "minecraft:ender_dragon_spawn_egg",
+   "loot": "stellarity:items/spawn_eggs/voided_slime",
+   "name": {
+    "k": "stellarity.items.spawn_eggs.voided_slime",
+    "f": "Voided Slime Spawn Egg"
+   },
+   "rarity": "common"
+  },
+  "loot:items/spawn_eggs/voided_zombie": {
+   "base": "minecraft:ender_dragon_spawn_egg",
+   "loot": "stellarity:items/spawn_eggs/voided_zombie",
+   "name": {
+    "k": "stellarity.items.spawn_eggs.voided_zombie",
+    "f": "Voided Zombie Spawn Egg"
+   },
+   "rarity": "common"
+  },
+  "book_of_conveyance": {
+   "base": "minecraft:knowledge_book",
+   "loot": "stellarity:items/spellbooks/conveyance",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "book_of_conveyance"
+   },
+   "name": {
+    "k": "stellarity.items.spellbooks.conveyance",
+    "f": "Book of Conveyance",
+    "c": "#A946E7",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.conveyance.description.1",
+      "f": "Casts a slow spark that",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.conveyance.description.2",
+      "f": "teleports you to the first block it hits",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.conveyance.description.3",
+      "f": "Tilt your head around to guide it",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.cooldown",
+      "f": "Cooldown: %s seconds",
+      "i": false,
+      "c": "#9E9E9E"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "book_of_jinx": {
+   "base": "minecraft:knowledge_book",
+   "loot": "stellarity:items/spellbooks/jinx",
+   "cmd": 90005,
+   "data": {
+    "stellarity.special_item": "book_of_jinx"
+   },
+   "name": {
+    "k": "stellarity.items.spellbooks.jinx",
+    "f": "Book of Jinx",
+    "c": "#F816FF",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.jinx.description.1",
+      "f": "Shoots a growing cloud",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.jinx.description.2",
+      "f": "which temporarily reduces defense",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.jinx.description.3",
+      "f": "of anything caught in it",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.cooldown",
+      "f": "Cooldown: %s seconds",
+      "i": false,
+      "c": "#9E9E9E"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "book_of_light": {
+   "base": "minecraft:knowledge_book",
+   "loot": "stellarity:items/spellbooks/light",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "book_of_light"
+   },
+   "name": {
+    "k": "stellarity.items.spellbooks.light",
+    "f": "Book of Light",
+    "c": "#FFF300",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.light.description.1",
+      "f": "Right Click to summon a friendly aura",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.light.description.2",
+      "f": "which grants healing and damage reduction",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.light.description.3",
+      "f": "to all nearby players inside",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.cooldown",
+      "f": "Cooldown: %s seconds",
+      "i": false,
+      "c": "#9E9E9E"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "book_of_return": {
+   "base": "minecraft:knowledge_book",
+   "loot": "stellarity:items/spellbooks/return",
+   "cmd": 90006,
+   "data": {
+    "stellarity.special_item": "book_of_return"
+   },
+   "name": {
+    "k": "stellarity.items.spellbooks.return",
+    "f": "Tome of Return",
+    "c": "#9C369F",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.return.description",
+      "f": "Teleports you to your spawnpoint",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.cooldown_long",
+      "f": "Cooldown: %s minutes",
+      "i": false,
+      "c": "#9E9E9E"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "book_of_updraft": {
+   "base": "minecraft:knowledge_book",
+   "loot": "stellarity:items/spellbooks/updraft",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "book_of_updraft"
+   },
+   "name": {
+    "k": "stellarity.items.spellbooks.updraft",
+    "f": "Book of Updraft",
+    "c": "#E0E0E0",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.updraft.description.1",
+      "f": "Right Click to push yourself upwards",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.updraft.description.2",
+      "f": "with a light gust of wind, giving you",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.updraft.description.3",
+      "f": "the ability to glide freely for a short time",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.spellbooks.cooldown",
+      "f": "Cooldown: %s seconds",
+      "i": false,
+      "c": "#9E9E9E"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "fisher_of_voids": {
+   "base": "minecraft:fishing_rod",
+   "loot": "stellarity:items/tools/fisher_of_voids",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "fisher_of_voids"
+   },
+   "name": {
+    "k": "stellarity.items.fisher_of_voids",
+    "f": "Fisher of Voids",
+    "c": "#8865AF",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.fisher_of_voids.description",
+      "f": "Void Fishing is slightly quicker",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hematic_pickaxe": {
+   "base": "minecraft:netherite_pickaxe",
+   "loot": "stellarity:items/tools/hematic_pickaxe",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "hematic_pickaxe"
+   },
+   "name": {
+    "k": "stellarity.items.tools.hematic_pickaxe",
+    "f": "Hematic Pickaxe",
+    "c": "#E53F3F",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.tools.hematic_pickaxe.description.1",
+      "f": "Sometimes digs out extra loot",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.tools.hematic_pickaxe.description.2",
+      "f": "from various stone blocks",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_tool": {
+   "base": "minecraft:netherite_axe",
+   "loot": "stellarity:items/tools/shulker/axe",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "shulker_tool"
+   },
+   "name": {
+    "k": "stellarity.items.tools.shulker.axe",
+    "f": "Shulker Axe",
+    "c": "#976A97",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_tool/hoe": {
+   "base": "minecraft:netherite_hoe",
+   "loot": "stellarity:items/tools/shulker/hoe",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "shulker_tool"
+   },
+   "name": {
+    "k": "stellarity.items.tools.shulker.hoe",
+    "f": "Shulker Hoe",
+    "c": "#976A97",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_tool/pickaxe": {
+   "base": "minecraft:netherite_pickaxe",
+   "loot": "stellarity:items/tools/shulker/pickaxe",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "shulker_tool"
+   },
+   "name": {
+    "k": "stellarity.items.tools.shulker.pickaxe",
+    "f": "Shulker Pickaxe",
+    "c": "#976A97",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_tool/shovel": {
+   "base": "minecraft:netherite_shovel",
+   "loot": "stellarity:items/tools/shulker/shovel",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "shulker_tool"
+   },
+   "name": {
+    "k": "stellarity.items.tools.shulker.shovel",
+    "f": "Shulker Shovel",
+    "c": "#976A97",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_tool/sword": {
+   "base": "minecraft:netherite_sword",
+   "loot": "stellarity:items/tools/shulker/sword",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "shulker_tool"
+   },
+   "name": {
+    "k": "stellarity.items.tools.shulker.sword",
+    "f": "Shulker Sword",
+    "c": "#976A97",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "bell_flower": {
+   "base": "minecraft:gold_nugget",
+   "loot": "stellarity:items/trinkets/bell_flower",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "bell_flower"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.bell_flower",
+    "f": "Bell Flower"
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.bell_flower.description",
+      "f": "Reveals nearby entities while held",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Donator Item -",
+      "i": false,
+      "c": "#F96854"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "copper_elektra_shield": {
+   "base": "minecraft:shield",
+   "loot": "stellarity:items/trinkets/copper_elektra_shield",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "copper_elektra_shield"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.copper_elektra_shield",
+    "f": "Copper Elektra Shield",
+    "c": "#E0976B",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.copper_elektra_shield.description.1",
+      "f": "Sneak to perform an elektrifying dash!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.copper_elektra_shield.description.2",
+      "f": "Can charge up to 3 dashes every 8 seconds",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.copper_elektra_shield.description.3",
+      "f": "Third dash takes longer to recharge",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.copper_elektra_shield.description.4",
+      "f": "Dashing through mobs halves recharge time",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "crest_of_the_end": {
+   "base": "minecraft:shield",
+   "loot": "stellarity:items/trinkets/crest_of_the_end",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "crest_of_the_end"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.crest_of_the_end",
+    "f": "Crest of The End",
+    "c": "#9936D6",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.crest_of_the_end.description.1",
+      "f": "Blocking damage adds extra power",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.crest_of_the_end.description.2",
+      "f": "to your next attack in retaliation",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "decayed_clover": {
+   "base": "minecraft:popped_chorus_fruit",
+   "loot": "stellarity:items/trinkets/decayed_clover",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "decayed_clover"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.decayed_clover",
+    "f": "Decayed Clover",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.decayed_clover.description.1",
+      "f": "Increases loot quality",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.decayed_clover.description.2",
+      "f": "Increases Void Fishing luck",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "dragons_eye": {
+   "base": "minecraft:popped_chorus_fruit",
+   "loot": "stellarity:items/trinkets/dragons_eye",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "dragons_eye"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.dragons_eye",
+    "f": "Dragon's Eye",
+    "c": "#9936D6",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.dragons_eye.description.1",
+      "f": "Pacifies most End mobs",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.dragons_eye.description.2",
+      "f": "Provides immunity to various debuffs",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.dragons_eye.description.3",
+      "f": "Works only while held",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/trinkets/duskberry": {
+   "base": "minecraft:sweet_berries",
+   "loot": "stellarity:items/trinkets/duskberry",
+   "cmd": 90000,
+   "name": {
+    "k": "stellarity.items.trinkets.duskberry",
+    "f": "Duskberry",
+    "c": "#AB6AD1",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.duskberry.description.1",
+      "f": "Empowers your speed, sight",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.duskberry.description.2",
+      "f": "and strength while held",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.duskberry.description.3",
+      "f": "Consuming or planting might",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.duskberry.description.4",
+      "f": "have dire consequences",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": " "
+     }
+    ],
+    [
+     {
+      "k": "- Member #666 Item -",
+      "i": false,
+      "c": "#76389B"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "endermans_hand": {
+   "base": "minecraft:popped_chorus_fruit",
+   "loot": "stellarity:items/trinkets/endermans_hand",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "endermans_hand"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.endermans_hand",
+    "f": "Enderman's Hand",
+    "c": "#ed8cff",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.endermans_hand.flavor_text",
+      "f": "'tbh, Armadillos aren't that bad...'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "life_crystal": {
+   "base": "minecraft:amethyst_shard",
+   "loot": "stellarity:items/trinkets/life_crystal",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "life_crystal"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.life_crystal",
+    "f": "Life Crystal",
+    "c": "#9936D6",
+    "i": false
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.life_crystal.description",
+      "f": "Standing still rapidly replenishes health",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "living_flesh": {
+   "base": "minecraft:rotten_flesh",
+   "loot": "stellarity:items/trinkets/living_flesh",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "living_flesh"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.living_flesh",
+    "f": "Living Flesh",
+    "c": "#E53F3F",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.living_flesh.description.1",
+      "f": "Increases life regeneration",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.living_flesh.description.2",
+      "f": "and movement speed when hurt",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.living_flesh.flavor_text",
+      "f": "'You can feel it beating...'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "soaring_insignia": {
+   "base": "minecraft:gold_nugget",
+   "loot": "stellarity:items/trinkets/soaring_insignia",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "soaring_insignia"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.soaring_insignia",
+    "f": "Soaring Insignia",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.soaring_insignia.description.1",
+      "f": "Grants infinite flight but with",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.soaring_insignia.description.2",
+      "f": "limited speed and agility",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.soaring_insignia.description.3",
+      "f": "Look up or down while sneaking to",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.soaring_insignia.description.4",
+      "f": "ascend or descend respectively",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "starstruck_shield": {
+   "base": "minecraft:shield",
+   "loot": "stellarity:items/trinkets/starstruck_shield",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "starstruck_shield"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.starstruck_shield",
+    "f": "Starstruck Shield",
+    "c": "#FF76D0",
+    "i": false
+   },
+   "rarity": "epic",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.starstruck_shield.description.1",
+      "f": "Stars will fall after blocking damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "void_locket": {
+   "base": "minecraft:iron_nugget",
+   "loot": "stellarity:items/trinkets/void_locket",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "void_locket"
+   },
+   "name": {
+    "k": "stellarity.items.trinkets.void_locket",
+    "f": "Void Locket"
+   },
+   "rarity": "rare",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.void_locket.description.1",
+      "f": "Can be imbued with any gem",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.void_locket.description.2",
+      "f": "on the Altar of The Accursed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.trinkets.void_locket.description.2",
+      "f": "An Enderite Shard is needed for imbuements",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "reinforced_horse_armor": {
+   "base": "minecraft:leather_horse_armor",
+   "loot": "stellarity:items/armor/reinforced_horse_armor",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "reinforced_horse_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.reinforced_horse_armor",
+    "f": "Reinforced Horse Armor",
+    "c": "#976A97"
+   },
+   "rarity": "uncommon"
+  },
+  "floral_armor": {
+   "base": "minecraft:leather_boots",
+   "loot": "stellarity:items/armor/floral/boots",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "floral_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.floral_armor.boots",
+    "f": "Floral Boots",
+    "c": "#FC92D3",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.1",
+      "f": "Shooting an enemy will bloom a flower over",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.2",
+      "f": "their head, which will explode shortly after",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.3",
+      "f": "Sneak while in tall plants to blend in with them",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "floral_armor/chestplate": {
+   "base": "minecraft:leather_chestplate",
+   "loot": "stellarity:items/armor/floral/chestplate",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "floral_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.floral_armor.chestplate",
+    "f": "Floral Chestplate",
+    "c": "#FC92D3",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.1",
+      "f": "Shooting an enemy will bloom a flower over",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.2",
+      "f": "their head, which will explode shortly after",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.3",
+      "f": "Sneak while in tall plants to blend in with them",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.piece_bonus",
+      "f": "ᴘɪᴇᴄᴇ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.piece_bonus.chestplate",
+      "f": "+25% Arrow Velocity",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "floral_armor/helmet": {
+   "base": "minecraft:leather_helmet",
+   "loot": "stellarity:items/armor/floral/helmet",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "floral_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.floral_armor.helmet",
+    "f": "Floral Helmet",
+    "c": "#FC92D3",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.1",
+      "f": "Shooting an enemy will bloom a flower over",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.2",
+      "f": "their head, which will explode shortly after",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.3",
+      "f": "Sneak while in tall plants to blend in with them",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "floral_armor/leggings": {
+   "base": "minecraft:leather_leggings",
+   "loot": "stellarity:items/armor/floral/leggings",
+   "cmd": 90003,
+   "data": {
+    "stellarity.special_item": "floral_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.floral_armor.boots",
+    "f": "Floral Boots",
+    "c": "#FC92D3",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.1",
+      "f": "Shooting an enemy will bloom a flower over",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.2",
+      "f": "their head, which will explode shortly after",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.set_bonus.3",
+      "f": "Sneak while in tall plants to blend in with them",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.piece_bonus",
+      "f": "ᴘɪᴇᴄᴇ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.floral_armor.piece_bonus.leggings",
+      "f": "+10% Arrow Damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_champion_armor": {
+   "base": "minecraft:leather_boots",
+   "loot": "stellarity:items/armor/chorus_champion/boots",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_champion_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.chorus_champion_armor.boots",
+    "f": "Chorus Champion Boots",
+    "c": "#A87CC4",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.1",
+      "f": "Fills you with Wrath of The Dragon,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.2",
+      "f": "providing ramping increasing damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.3",
+      "f": "on combo attacks!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_champion_armor/chestplate": {
+   "base": "minecraft:leather_chestplate",
+   "loot": "stellarity:items/armor/chorus_champion/chestplate",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_champion_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.chorus_champion_armor.chestplate",
+    "f": "Chorus Champion Chestplate",
+    "c": "#A87CC4",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.1",
+      "f": "Fills you with Wrath of The Dragon,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.2",
+      "f": "providing ramping increasing damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.3",
+      "f": "on combo attacks!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_champion_armor/helmet": {
+   "base": "minecraft:leather_helmet",
+   "loot": "stellarity:items/armor/chorus_champion/helmet",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_champion_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.chorus_champion_armor.helmet",
+    "f": "Chorus Champion Helmet",
+    "c": "#A87CC4",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.1",
+      "f": "Fills you with Wrath of The Dragon,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.2",
+      "f": "providing ramping increasing damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.3",
+      "f": "on combo attacks!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "chorus_champion_armor/leggings": {
+   "base": "minecraft:leather_leggings",
+   "loot": "stellarity:items/armor/chorus_champion/leggings",
+   "cmd": 90000,
+   "data": {
+    "stellarity.special_item": "chorus_champion_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.chorus_champion_armor.leggings",
+    "f": "Chorus Champion Leggings",
+    "c": "#A87CC4",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.1",
+      "f": "Fills you with Wrath of The Dragon,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.2",
+      "f": "providing ramping increasing damage",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.chorus_champion_armor.set_bonus.3",
+      "f": "on combo attacks!",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_armor": {
+   "base": "minecraft:leather_boots",
+   "loot": "stellarity:items/armor/shulker/boots",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "shulker_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.shulker_armor.boots",
+    "f": "Shulker Boots",
+    "c": "#976A97",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.1",
+      "f": "Shulker Bullets will hunt down your attackers",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.2",
+      "f": "Take less damage when swarmed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_armor/chestplate": {
+   "base": "minecraft:leather_chestplate",
+   "loot": "stellarity:items/armor/shulker/chestplate",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "shulker_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.shulker_armor.chestplate",
+    "f": "Shulker Chestplate",
+    "c": "#976A97",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.1",
+      "f": "Shulker Bullets will hunt down your attackers",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.2",
+      "f": "Take less damage when swarmed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.piece_bonus",
+      "f": "ᴘɪᴇᴄᴇ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.piece_bonus.chestplate",
+      "f": "Immunity to Weakness",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_armor/helmet": {
+   "base": "minecraft:leather_helmet",
+   "loot": "stellarity:items/armor/shulker/helmet",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "shulker_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.shulker_armor.helmet",
+    "f": "Shulker Helmet",
+    "c": "#976A97",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.1",
+      "f": "Shulker Bullets will hunt down your attackers",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.2",
+      "f": "Take less damage when swarmed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "shulker_armor/leggings": {
+   "base": "minecraft:leather_leggings",
+   "loot": "stellarity:items/armor/shulker/leggings",
+   "cmd": 90002,
+   "data": {
+    "stellarity.special_item": "shulker_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.shulker_armor.leggings",
+    "f": "Shulker Leggings",
+    "c": "#976A97",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.1",
+      "f": "Shulker Bullets will hunt down your attackers",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.set_bonus.2",
+      "f": "Take less damage when swarmed",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.piece_bonus",
+      "f": "ᴘɪᴇᴄᴇ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.shulker_armor.piece_bonus.leggings",
+      "f": "Immunity to Levitation",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hallowed_armor": {
+   "base": "minecraft:leather_boots",
+   "loot": "stellarity:items/armor/hallowed/boots",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "hallowed_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.hallowed_armor.boots",
+    "f": "Hallowed Boots",
+    "c": "#FFDD52",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.1",
+      "f": "Grants the ability to dodge attacks,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.2",
+      "f": "nullifying all damage and knockback",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hallowed_armor/chestplate": {
+   "base": "minecraft:leather_chestplate",
+   "loot": "stellarity:items/armor/hallowed/chestplate",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "hallowed_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.hallowed_armor.chestplate",
+    "f": "Hallowed Chestplate",
+    "c": "#FFDD52",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.1",
+      "f": "Grants the ability to dodge attacks,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.2",
+      "f": "nullifying all damage and knockback",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hallowed_armor/helmet": {
+   "base": "minecraft:leather_helmet",
+   "loot": "stellarity:items/armor/hallowed/helmet",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "hallowed_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.hallowed_armor.helmet",
+    "f": "Hallowed Helmet",
+    "c": "#FFDD52",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.1",
+      "f": "Grants the ability to dodge attacks,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.2",
+      "f": "nullifying all damage and knockback",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hallowed_armor/leggings": {
+   "base": "minecraft:leather_leggings",
+   "loot": "stellarity:items/armor/hallowed/leggings",
+   "cmd": 90001,
+   "data": {
+    "stellarity.special_item": "hallowed_armor"
+   },
+   "name": {
+    "k": "stellarity.items.armors.hallowed_armor.leggings",
+    "f": "Hallowed Leggings",
+    "c": "#FFDD52",
+    "i": false
+   },
+   "rarity": "uncommon",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.set_bonus",
+      "f": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs:",
+      "i": false,
+      "c": "#FF9952"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.1",
+      "f": "Grants the ability to dodge attacks,",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.armors.hallowed_armor.set_bonus.2",
+      "f": "nullifying all damage and knockback",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "amarene": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/amarene",
+   "data": {
+    "stellarity.special_item": "amarene"
+   },
+   "name": {
+    "k": "stellarity.items.potions.amarena",
+    "f": "Amarene",
+    "c": "#C90D17",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.potions.amarena.description",
+      "f": "Looks like wine, but it really isn't",
+      "i": false,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.potions.amarena.flavor_text",
+      "f": "'forbidden juice'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "blind_rage_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/blind_rage_potion",
+   "data": {
+    "stellarity.special_item": "blind_rage_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.blind_rage_potion",
+    "f": "Blind Rage Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "blind_rage_potion_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/blind_rage_potion_ext",
+   "data": {
+    "stellarity.special_item": "blind_rage_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.blind_rage_potion",
+    "f": "Blind Rage Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "endurance_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/endurance_potion",
+   "data": {
+    "stellarity.special_item": "endurance_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.endurance_potion",
+    "f": "Endurance Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "endurance_potion_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/endurance_potion_ext",
+   "data": {
+    "stellarity.special_item": "endurance_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.endurance_potion",
+    "f": "Endurance Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "endurance_potion_ii": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/endurance_potion_ii",
+   "data": {
+    "stellarity.special_item": "endurance_potion_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.endurance_potion",
+    "f": "Endurance Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "entanglement_potion": {
+   "base": "minecraft:splash_potion",
+   "loot": "stellarity:items/potions/entanglement_potion",
+   "data": {
+    "stellarity.special_item": "entanglement_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.entanglement_potion",
+    "f": "Entanglement Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "entanglement_potion_ext": {
+   "base": "minecraft:splash_potion",
+   "loot": "stellarity:items/potions/entanglement_potion_ext",
+   "data": {
+    "stellarity.special_item": "entanglement_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.entanglement_potion",
+    "f": "Entanglement Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "entanglement_potion_ii": {
+   "base": "minecraft:splash_potion",
+   "loot": "stellarity:items/potions/entanglement_potion_ii",
+   "data": {
+    "stellarity.special_item": "entanglement_potion_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.entanglement_potion",
+    "f": "Entanglement Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "frost_cloud_potion": {
+   "base": "minecraft:lingering_potion",
+   "loot": "stellarity:items/potions/frost_cloud_potion",
+   "data": {
+    "stellarity.special_item": "frost_cloud_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.frost_cloud_potion",
+    "f": "Frost Cloud Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hellfire_treader_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/hellfire_treader_potion",
+   "data": {
+    "stellarity.special_item": "hellfire_treader_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.hellfire_treader_potion",
+    "f": "Hellfire Treader Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hellfire_treader_potion_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/hellfire_treader_potion_ext",
+   "data": {
+    "stellarity.special_item": "hellfire_treader_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.hellfire_treader_potion",
+    "f": "Hellfire Treader Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "hellfire_treader_potion_ii": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/hellfire_treader_potion_ii",
+   "data": {
+    "stellarity.special_item": "hellfire_treader_potion_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.hellfire_treader_potion",
+    "f": "Hellfire Treader Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "lifeforce_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/lifeforce_potion",
+   "data": {
+    "stellarity.special_item": "lifeforce_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.lifeforce_potion",
+    "f": "Lifeforce Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "lifeforce_potion_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/lifeforce_potion_ext",
+   "data": {
+    "stellarity.special_item": "lifeforce_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.lifeforce_potion",
+    "f": "Lifeforce Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "lifeforce_potion_ii": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/lifeforce_potion_ii",
+   "data": {
+    "stellarity.special_item": "lifeforce_potion_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.lifeforce_potion",
+    "f": "Lifeforce Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "loot:items/potions/luck_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/luck_potion",
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "poseidons_nectar": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/poseidons_nectar",
+   "data": {
+    "stellarity.special_item": "poseidons_nectar"
+   },
+   "name": {
+    "k": "stellarity.items.potions.poseidons_nectar",
+    "f": "Poseidon's Nectar",
+    "c": "yellow",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "red_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/red_potion",
+   "data": {
+    "stellarity.special_item": "red_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.red_potion",
+    "f": "Red Potion",
+    "c": "#FF5454",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.potions.red_potion.flavor_text",
+      "f": "'Just drink it, what could go wrong?'",
+      "i": true,
+      "c": "#EEEEEE"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "regeneraga": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/regeneraga",
+   "data": {
+    "stellarity.special_item": "regeneraga"
+   },
+   "name": {
+    "k": "stellarity.items.potions.regeneraga",
+    "f": "Regeneraga",
+    "c": "yellow",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "regeneraga_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/regeneraga_ext",
+   "data": {
+    "stellarity.special_item": "regeneraga_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.regeneraga",
+    "f": "Regeneraga",
+    "c": "yellow",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "regeneraga_ii": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/regeneraga_ii",
+   "data": {
+    "stellarity.special_item": "regeneraga_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.regeneraga",
+    "f": "Regeneraga",
+    "c": "yellow",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "royal_jelly": {
+   "base": "minecraft:honey_bottle",
+   "loot": "stellarity:items/potions/royal_jelly",
+   "data": {
+    "stellarity.special_item": "royal_jelly"
+   },
+   "name": {
+    "k": "stellarity.items.potions.royal_jelly",
+    "f": "Royal Jelly",
+    "c": "yellow",
+    "i": false
+   },
+   "food": {
+    "n": 6,
+    "s": 3.6,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "k": "effect.minecraft.absorption",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(1:00)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.potions.royal_jelly.usage",
+      "f": "Cleanses all debuffs",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "royal_jelly_ii": {
+   "base": "minecraft:honey_bottle",
+   "loot": "stellarity:items/potions/royal_jelly_ii",
+   "data": {
+    "stellarity.special_item": "royal_jelly_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.royal_jelly",
+    "f": "Royal Jelly",
+    "c": "yellow",
+    "i": false
+   },
+   "food": {
+    "n": 6,
+    "s": 3.6,
+    "always": true
+   },
+   "lore": [
+    [
+     {
+      "k": "effect.minecraft.absorption",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "k": "potion.potency.1",
+      "i": false,
+      "c": "blue"
+     },
+     {
+      "i": false,
+      "t": " "
+     },
+     {
+      "t": "(0:30)",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "k": "stellarity.items.potions.royal_jelly.usage",
+      "f": "Cleanses all debuffs",
+      "i": false,
+      "c": "blue"
+     }
+    ],
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "spelunker_potion": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/spelunker_potion",
+   "data": {
+    "stellarity.special_item": "spelunker_potion"
+   },
+   "name": {
+    "k": "stellarity.items.potions.spelunker_potion",
+    "f": "Spelunker Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "spelunker_potion_ext": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/spelunker_potion_ext",
+   "data": {
+    "stellarity.special_item": "spelunker_potion_ext"
+   },
+   "name": {
+    "k": "stellarity.items.potions.spelunker_potion",
+    "f": "Spelunker Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  },
+  "spelunker_potion_ii": {
+   "base": "minecraft:potion",
+   "loot": "stellarity:items/potions/spelunker_potion_ii",
+   "data": {
+    "stellarity.special_item": "spelunker_potion_ii"
+   },
+   "name": {
+    "k": "stellarity.items.potions.spelunker_potion",
+    "f": "Spelunker Potion",
+    "c": "white",
+    "i": false
+   },
+   "lore": [
+    [
+     {
+      "i": false,
+      "t": ""
+     }
+    ],
+    [
+     {
+      "k": "Stellarity",
+      "i": true,
+      "c": "#CC26FF"
+     }
+    ]
+   ]
+  }
+ },
+ "cauldron": [
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:bowl",
+     "n": 1
+    },
+    {
+     "v": "minecraft:chorus_flower",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "chorus_stew"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:lapis_lazuli",
+     "n": 2
+    }
+   ],
+   "out": {
+    "v": "minecraft:experience_bottle"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:gold_block",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "golden_chorus_fruit"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:sugar",
+     "n": 2
+    }
+   ],
+   "out": {
+    "s": "candied_chorus_fruit"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:wheat",
+     "n": 1
+    },
+    {
+     "v": "minecraft:blaze_powder",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "fried_chorus_fruit"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "s": "enderman_flesh",
+     "n": 1
+    },
+    {
+     "v": "minecraft:blaze_powder",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "grilled_enderman_flesh"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "s": "enderman_flesh",
+     "n": 1
+    },
+    {
+     "v": "minecraft:ice",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "frozen_carpaccio"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:sugar",
+     "n": 1
+    },
+    {
+     "v": "minecraft:egg",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "chorus_pie"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "golden_chorus_fruit",
+     "n": 1
+    },
+    {
+     "v": "minecraft:bowl",
+     "n": 1
+    },
+    {
+     "s": "grilled_enderman_flesh",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "pho"
+   },
+   "breath": 4
+  },
+  {
+   "in": [
+    {
+     "s": "shulker_body",
+     "n": 1
+    },
+    {
+     "v": "minecraft:golden_carrot",
+     "n": 1
+    },
+    {
+     "v": "minecraft:baked_potato",
+     "n": 1
+    },
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 2
+    }
+   ],
+   "out": {
+    "s": "shepherds_pie"
+   },
+   "breath": 5
+  },
+  {
+   "in": [
+    {
+     "s": "ender_koi",
+     "n": 1
+    },
+    {
+     "v": "minecraft:dried_kelp",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "sushi"
+   },
+   "breath": 1
+  },
+  {
+   "in": [
+    {
+     "s": "prismite",
+     "n": 1
+    },
+    {
+     "v": "minecraft:dried_kelp",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "prismatic_sushi"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit",
+     "n": 2
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "chorus_juice"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "fleshy_piranha",
+     "n": 1
+    },
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "blind_rage_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "blind_rage_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "blind_rage_potion_ext"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:iron_ingot",
+     "n": 1
+    },
+    {
+     "v": "minecraft:popped_chorus_fruit",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "endurance_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "endurance_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "endurance_potion_ext"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "endurance_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "endurance_potion_ii"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "s": "overgrown_cod",
+     "n": 1
+    },
+    {
+     "v": "minecraft:gunpowder",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "entanglement_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "entanglement_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "entanglement_potion_ext"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "entanglement_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "entanglement_potion_ii"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "frost_minnow",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:packed_ice",
+     "n": 2
+    },
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "frost_cloud_potion"
+   },
+   "breath": 4
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "s": "flarefin_koi",
+     "n": 1
+    },
+    {
+     "v": "minecraft:sugar",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "hellfire_treader_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "hellfire_treader_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "hellfire_treader_potion_ext"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "hellfire_treader_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "hellfire_treader_potion_ii"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "s": "prismite",
+     "n": 1
+    },
+    {
+     "s": "starlight_soot",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "lifeforce_potion"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "lifeforce_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "lifeforce_potion_ext"
+   },
+   "breath": 4
+  },
+  {
+   "in": [
+    {
+     "s": "lifeforce_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "lifeforce_potion_ii"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:brown_mushroom",
+     "n": 1
+    },
+    {
+     "v": "minecraft:gold_ingot",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "spelunker_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:red_mushroom",
+     "n": 1
+    },
+    {
+     "v": "minecraft:gold_ingot",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "spelunker_potion"
+   },
+   "breath": 2
+  },
+  {
+   "in": [
+    {
+     "s": "spelunker_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:redstone",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "spelunker_potion_ext"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "s": "spelunker_potion",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glowstone_dust",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "spelunker_potion_ii"
+   },
+   "breath": 3
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:short_grass",
+     "n": 2
+    },
+    {
+     "v": "minecraft:diamond",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "loot:items/potions/luck_potion"
+   },
+   "breath": 5
+  },
+  {
+   "in": [
+    {
+     "s": "bubblefish",
+     "n": 1
+    },
+    {
+     "v": "minecraft:nautilus_shell",
+     "n": 1
+    },
+    {
+     "v": "minecraft:prismarine_shard",
+     "n": 1
+    },
+    {
+     "v": "minecraft:honey_bottle",
+     "n": 1
+    },
+    {
+     "v": "minecraft:kelp",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "poseidons_nectar"
+   },
+   "breath": 6
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:wither_rose",
+     "n": 1
+    },
+    {
+     "v": "minecraft:wither_skeleton_skull",
+     "n": 1
+    },
+    {
+     "v": "minecraft:red_dye",
+     "n": 1
+    },
+    {
+     "v": "minecraft:sweet_berries",
+     "n": 1
+    },
+    {
+     "v": "minecraft:nether_wart_block",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "red_potion"
+   },
+   "breath": 7
+  },
+  {
+   "in": [
+    {
+     "s": "crimson_tigerfish",
+     "n": 1
+    },
+    {
+     "s": "prismite",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glistering_melon_slice",
+     "n": 1
+    },
+    {
+     "v": "minecraft:ghast_tear",
+     "n": 1
+    },
+    {
+     "v": "minecraft:nether_wart",
+     "n": 1
+    },
+    {
+     "v": "minecraft:glass_bottle",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "regeneraga"
+   },
+   "breath": 4
+  },
+  {
+   "in": [
+    {
+     "s": "regeneraga",
+     "n": 1
+    },
+    {
+     "s": "starlight_soot",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "regeneraga_ii"
+   },
+   "breath": 4
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:honey_bottle",
+     "n": 1
+    },
+    {
+     "s": "starlight_soot",
+     "n": 1
+    },
+    {
+     "v": "minecraft:amethyst_shard",
+     "n": 2
+    }
+   ],
+   "out": {
+    "s": "royal_jelly"
+   },
+   "breath": 5
+  },
+  {
+   "in": [
+    {
+     "s": "royal_jelly",
+     "n": 1
+    },
+    {
+     "s": "starlight_soot",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "royal_jelly_ii"
+   },
+   "breath": 3
+  }
+ ],
+ "altar": [
+  {
+   "in": [
+    {
+     "v": "minecraft:enchanted_book",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "cursed_tome"
+   },
+   "keeps": false,
+   "src": "mechanics/altar_of_accursed/crafting/items/cursed_tome"
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:iron_ingot",
+     "n": 1
+    },
+    {
+     "v": "minecraft:popped_chorus_fruit",
+     "n": 2
+    }
+   ],
+   "out": {
+    "s": "chorus_plating"
+   },
+   "keeps": false,
+   "src": "mechanics/altar_of_accursed/crafting/items/chorus_plating"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:purpur_block",
+     "n": 9
+    },
+    {
+     "s": "enderite_shard",
+     "n": 5
+    }
+   ],
+   "out": {
+    "s": "enderite_smithing_template"
+   },
+   "keeps": false,
+   "src": "mechanics/altar_of_accursed/crafting/items/smithing_template"
+  },
+  {
+   "in": [
+    {
+     "v": "minecraft:barrel",
+     "n": 1
+    },
+    {
+     "v": "minecraft:iron_block",
+     "n": 1
+    },
+    {
+     "v": "minecraft:gold_block",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "pandoras_barrel"
+   },
+   "keeps": false,
+   "src": "mechanics/altar_of_accursed/crafting/items/pandoras_barrel"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "s": "sharanga",
+     "n": 1
+    },
+    {
+     "v": "minecraft:phantom_membrane",
+     "n": 8
+    },
+    {
+     "v": "minecraft:diamond",
+     "n": 3
+    }
+   ],
+   "out": {
+    "s": "spectral_fury"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/items/spectral_fury"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "s": "living_flesh",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_pickaxe",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "hematic_pickaxe"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/items/hematic_pickaxe"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:bow",
+     "n": 1
+    },
+    {
+     "s": "enderite_shard",
+     "n": 16
+    },
+    {
+     "v": "minecraft:dragon_breath",
+     "n": 8
+    }
+   ],
+   "out": {
+    "s": "loot:items/call_of_the_void"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/items/call_of_the_void"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:trident",
+     "n": 1
+    },
+    {
+     "v": "minecraft:breeze_rod",
+     "n": 2
+    },
+    {
+     "s": "sand_rune",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "sandstorm_trident"
+   },
+   "keeps": false,
+   "src": "mechanics/altar_of_accursed/crafting/items/sandstorm_trident"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_pickaxe",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_tool/pickaxe"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/shulker_tools/pickaxe"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_axe",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_tool"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/shulker_tools/axe"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_shovel",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_tool/shovel"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/shulker_tools/shovel"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_hoe",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_tool/hoe"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/shulker_tools/hoe"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_sword",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_tool/sword"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/shulker_tools/sword"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_helmet",
+     "n": 1
+    },
+    {
+     "s": "hallowed_ingot",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "hallowed_armor/helmet"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/hallowed/helmet"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_chestplate",
+     "n": 1
+    },
+    {
+     "s": "hallowed_ingot",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "hallowed_armor/chestplate"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/hallowed/chestplate"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_leggings",
+     "n": 1
+    },
+    {
+     "s": "hallowed_ingot",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "hallowed_armor/leggings"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/hallowed/leggings"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_boots",
+     "n": 1
+    },
+    {
+     "s": "hallowed_ingot",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "hallowed_armor"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/hallowed/boots"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_helmet",
+     "n": 1
+    },
+    {
+     "s": "chorus_plating",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "chorus_champion_armor/helmet"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/ancient/helmet"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_chestplate",
+     "n": 1
+    },
+    {
+     "s": "chorus_plating",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "chorus_champion_armor/chestplate"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/ancient/chestplate"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_leggings",
+     "n": 1
+    },
+    {
+     "s": "chorus_plating",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "chorus_champion_armor/leggings"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/ancient/leggings"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:netherite_boots",
+     "n": 1
+    },
+    {
+     "s": "chorus_plating",
+     "n": 4
+    }
+   ],
+   "out": {
+    "s": "chorus_champion_armor"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/ancient/boots"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_helmet",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_armor/helmet"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/shulker/helmet"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_chestplate",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_armor/chestplate"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/shulker/chestplate"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_leggings",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_armor/leggings"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/shulker/leggings"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:shulker_shell",
+     "n": 4
+    },
+    {
+     "v": "minecraft:netherite_boots",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "shulker_armor"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/shulker/boots"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:cherry_leaves",
+     "n": 8
+    },
+    {
+     "v": "minecraft:netherite_helmet",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "floral_armor/helmet"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/floral/helmet"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:cherry_leaves",
+     "n": 8
+    },
+    {
+     "v": "minecraft:netherite_chestplate",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "floral_armor/chestplate"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/floral/chestplate"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:cherry_leaves",
+     "n": 8
+    },
+    {
+     "v": "minecraft:netherite_leggings",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "floral_armor/leggings"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/floral/leggings"
+  },
+  {
+   "in": [
+    {
+     "s": "enderite_smithing_template",
+     "n": 1
+    },
+    {
+     "v": "minecraft:cherry_leaves",
+     "n": 8
+    },
+    {
+     "v": "minecraft:netherite_boots",
+     "n": 1
+    }
+   ],
+   "out": {
+    "s": "floral_armor"
+   },
+   "keeps": true,
+   "src": "mechanics/altar_of_accursed/crafting/armor/floral/boots"
+  }
+ ],
+ "elytra_dyes": [
+  [
+   "white_dye",
+   "white"
+  ],
+  [
+   "light_gray_dye",
+   "light_gray"
+  ],
+  [
+   "gray_dye",
+   "gray"
+  ],
+  [
+   "black_dye",
+   "black"
+  ],
+  [
+   "brown_dye",
+   "brown"
+  ],
+  [
+   "red_dye",
+   "red"
+  ],
+  [
+   "orange_dye",
+   "orange"
+  ],
+  [
+   "yellow_dye",
+   "yellow"
+  ],
+  [
+   "lime_dye",
+   "lime"
+  ],
+  [
+   "green_dye",
+   "green"
+  ],
+  [
+   "cyan_dye",
+   "cyan"
+  ],
+  [
+   "light_blue_dye",
+   "light_blue"
+  ],
+  [
+   "blue_dye",
+   "blue"
+  ],
+  [
+   "purple_dye",
+   "purple"
+  ],
+  [
+   "magenta_dye",
+   "magenta"
+  ],
+  [
+   "pink_dye",
+   "pink"
+  ]
+ ],
+ "consecration": [
+  {
+   "tag": "golden_carrot",
+   "in": [
+    {
+     "v": "minecraft:golden_carrot"
+    }
+   ],
+   "out": {
+    "s": "lucky_carrot"
+   }
+  },
+  {
+   "tag": "poisonous_potato",
+   "in": [
+    {
+     "v": "minecraft:poisonous_potato"
+    }
+   ],
+   "out": {
+    "s": "cleansing_potato"
+   }
+  },
+  {
+   "tag": "chorus_fruit",
+   "in": [
+    {
+     "v": "minecraft:chorus_fruit"
+    }
+   ],
+   "out": {
+    "s": "energizing_fruit"
+   }
+  },
+  {
+   "tag": "rabbit_stew",
+   "in": [
+    {
+     "v": "minecraft:rabbit_stew"
+    }
+   ],
+   "out": {
+    "s": "endurance_brew"
+   }
+  },
+  {
+   "tag": "beetroot",
+   "in": [
+    {
+     "v": "minecraft:beetroot"
+    }
+   ],
+   "out": {
+    "s": "rageroot"
+   }
+  },
+  {
+   "tag": "sweet_berries",
+   "in": [
+    {
+     "v": "minecraft:sweet_berries"
+    }
+   ],
+   "out": {
+    "s": "fury_berries"
+   }
+  },
+  {
+   "tag": "enchanted_golden_apple",
+   "in": [
+    {
+     "v": "minecraft:enchanted_golden_apple"
+    }
+   ],
+   "out": {
+    "s": "miracle_fruit"
+   }
+  },
+  {
+   "tag": "leaves",
+   "in": [
+    {
+     "v": "minecraft:oak_leaves"
+    },
+    {
+     "v": "minecraft:birch_leaves"
+    },
+    {
+     "v": "minecraft:spruce_leaves"
+    },
+    {
+     "v": "minecraft:jungle_leaves"
+    },
+    {
+     "v": "minecraft:acacia_leaves"
+    },
+    {
+     "v": "minecraft:dark_oak_leaves"
+    },
+    {
+     "v": "minecraft:mangrove_leaves"
+    },
+    {
+     "v": "minecraft:azalea_leaves"
+    },
+    {
+     "v": "minecraft:flowering_azalea_leaves"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cherry_leaves"
+   }
+  },
+  {
+   "tag": "logs",
+   "in": [
+    {
+     "v": "minecraft:oak_log"
+    },
+    {
+     "v": "minecraft:birch_log"
+    },
+    {
+     "v": "minecraft:spruce_log"
+    },
+    {
+     "v": "minecraft:jungle_log"
+    },
+    {
+     "v": "minecraft:dark_oak_log"
+    },
+    {
+     "v": "minecraft:acacia_log"
+    },
+    {
+     "v": "minecraft:mangrove_log"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cherry_log"
+   }
+  },
+  {
+   "tag": "woods",
+   "in": [
+    {
+     "v": "minecraft:oak_wood"
+    },
+    {
+     "v": "minecraft:birch_wood"
+    },
+    {
+     "v": "minecraft:spruce_wood"
+    },
+    {
+     "v": "minecraft:jungle_wood"
+    },
+    {
+     "v": "minecraft:dark_oak_wood"
+    },
+    {
+     "v": "minecraft:acacia_wood"
+    },
+    {
+     "v": "minecraft:mangrove_wood"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cherry_wood"
+   }
+  },
+  {
+   "tag": "stripped_logs",
+   "in": [
+    {
+     "v": "minecraft:stripped_oak_log"
+    },
+    {
+     "v": "minecraft:stripped_birch_log"
+    },
+    {
+     "v": "minecraft:stripped_spruce_log"
+    },
+    {
+     "v": "minecraft:stripped_jungle_log"
+    },
+    {
+     "v": "minecraft:stripped_dark_oak_log"
+    },
+    {
+     "v": "minecraft:stripped_acacia_log"
+    },
+    {
+     "v": "minecraft:stripped_mangrove_log"
+    }
+   ],
+   "out": {
+    "v": "minecraft:stripped_cherry_log"
+   }
+  },
+  {
+   "tag": "stripped_woods",
+   "in": [
+    {
+     "v": "minecraft:stripped_oak_wood"
+    },
+    {
+     "v": "minecraft:stripped_birch_wood"
+    },
+    {
+     "v": "minecraft:stripped_spruce_wood"
+    },
+    {
+     "v": "minecraft:stripped_jungle_wood"
+    },
+    {
+     "v": "minecraft:stripped_dark_oak_wood"
+    },
+    {
+     "v": "minecraft:stripped_acacia_wood"
+    },
+    {
+     "v": "minecraft:stripped_mangrove_wood"
+    }
+   ],
+   "out": {
+    "v": "minecraft:stripped_cherry_wood"
+   }
+  },
+  {
+   "tag": "wither_rose",
+   "in": [
+    {
+     "v": "minecraft:wither_rose"
+    }
+   ],
+   "out": {
+    "v": "minecraft:poppy"
+   }
+  },
+  {
+   "tag": "dead_bush",
+   "in": [
+    {
+     "v": "minecraft:dead_bush"
+    }
+   ],
+   "out": {
+    "v": "minecraft:pink_petals"
+   }
+  },
+  {
+   "tag": "ink_sac",
+   "in": [
+    {
+     "v": "minecraft:ink_sac"
+    }
+   ],
+   "out": {
+    "v": "minecraft:glow_ink_sac"
+   }
+  },
+  {
+   "tag": "glow_ink_sac",
+   "in": [
+    {
+     "v": "minecraft:glow_ink_sac"
+    }
+   ],
+   "out": {
+    "v": "minecraft:ink_sac"
+   }
+  },
+  {
+   "tag": "brick",
+   "in": [
+    {
+     "v": "minecraft:brick"
+    }
+   ],
+   "out": {
+    "v": "minecraft:nether_brick"
+   }
+  },
+  {
+   "tag": "nether_brick",
+   "in": [
+    {
+     "v": "minecraft:nether_brick"
+    }
+   ],
+   "out": {
+    "v": "minecraft:brick"
+   }
+  },
+  {
+   "tag": "slime_block",
+   "in": [
+    {
+     "v": "minecraft:slime_block"
+    }
+   ],
+   "out": {
+    "v": "minecraft:honey_block"
+   }
+  },
+  {
+   "tag": "honey_block",
+   "in": [
+    {
+     "v": "minecraft:honey_block"
+    }
+   ],
+   "out": {
+    "v": "minecraft:slime_block"
+   }
+  },
+  {
+   "tag": "torch",
+   "in": [
+    {
+     "v": "minecraft:torch"
+    }
+   ],
+   "out": {
+    "v": "minecraft:soul_torch"
+   }
+  },
+  {
+   "tag": "soul_torch",
+   "in": [
+    {
+     "v": "minecraft:soul_torch"
+    }
+   ],
+   "out": {
+    "v": "minecraft:torch"
+   }
+  },
+  {
+   "tag": "lantern",
+   "in": [
+    {
+     "v": "minecraft:lantern"
+    }
+   ],
+   "out": {
+    "v": "minecraft:soul_lantern"
+   }
+  },
+  {
+   "tag": "soul_lantern",
+   "in": [
+    {
+     "v": "minecraft:soul_lantern"
+    }
+   ],
+   "out": {
+    "v": "minecraft:lantern"
+   }
+  },
+  {
+   "tag": "campfire",
+   "in": [
+    {
+     "v": "minecraft:campfire"
+    }
+   ],
+   "out": {
+    "v": "minecraft:soul_campfire"
+   }
+  },
+  {
+   "tag": "soul_campfire",
+   "in": [
+    {
+     "v": "minecraft:soul_campfire"
+    }
+   ],
+   "out": {
+    "v": "minecraft:campfire"
+   }
+  },
+  {
+   "tag": "glowstone",
+   "in": [
+    {
+     "v": "minecraft:glowstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:shroomlight"
+   }
+  },
+  {
+   "tag": "shroomlight",
+   "in": [
+    {
+     "v": "minecraft:shroomlight"
+    }
+   ],
+   "out": {
+    "v": "minecraft:glowstone"
+   }
+  },
+  {
+   "tag": "chorus_flower",
+   "in": [
+    {
+     "v": "minecraft:chorus_flower"
+    }
+   ],
+   "out": {
+    "v": "minecraft:spore_blossom"
+   }
+  },
+  {
+   "tag": "spore_blossom",
+   "in": [
+    {
+     "v": "minecraft:spore_blossom"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chorus_flower"
+   }
+  },
+  {
+   "tag": "pumpkin",
+   "in": [
+    {
+     "v": "minecraft:pumpkin"
+    }
+   ],
+   "out": {
+    "v": "minecraft:melon"
+   }
+  },
+  {
+   "tag": "melon",
+   "in": [
+    {
+     "v": "minecraft:melon"
+    }
+   ],
+   "out": {
+    "v": "minecraft:pumpkin"
+   }
+  },
+  {
+   "tag": "pumpkin_seeds",
+   "in": [
+    {
+     "v": "minecraft:pumpkin_seeds"
+    }
+   ],
+   "out": {
+    "v": "minecraft:melon_seeds"
+   }
+  },
+  {
+   "tag": "melon_seeds",
+   "in": [
+    {
+     "v": "minecraft:melon_seeds"
+    }
+   ],
+   "out": {
+    "v": "minecraft:pumpkin_seeds"
+   }
+  },
+  {
+   "tag": "obsidian",
+   "in": [
+    {
+     "v": "minecraft:obsidian"
+    }
+   ],
+   "out": {
+    "v": "minecraft:crying_obsidian"
+   }
+  },
+  {
+   "tag": "crying_obsidian",
+   "in": [
+    {
+     "v": "minecraft:crying_obsidian"
+    }
+   ],
+   "out": {
+    "v": "minecraft:obsidian"
+   }
+  },
+  {
+   "tag": "magma_cream",
+   "in": [
+    {
+     "v": "minecraft:magma_cream"
+    }
+   ],
+   "out": {
+    "v": "minecraft:blaze_rod"
+   }
+  },
+  {
+   "tag": "blaze_rod",
+   "in": [
+    {
+     "v": "minecraft:blaze_rod"
+    }
+   ],
+   "out": {
+    "v": "minecraft:magma_cream"
+   }
+  },
+  {
+   "tag": "azalea",
+   "in": [
+    {
+     "v": "minecraft:azalea"
+    }
+   ],
+   "out": {
+    "v": "minecraft:flowering_azalea"
+   }
+  },
+  {
+   "tag": "flowering_azalea",
+   "in": [
+    {
+     "v": "minecraft:flowering_azalea"
+    }
+   ],
+   "out": {
+    "v": "minecraft:azalea"
+   }
+  },
+  {
+   "tag": "azalea_leaves",
+   "in": [
+    {
+     "v": "minecraft:azalea_leaves"
+    }
+   ],
+   "out": {
+    "v": "minecraft:flowering_azalea_leaves"
+   }
+  },
+  {
+   "tag": "flowering_azalea_leaves",
+   "in": [
+    {
+     "v": "minecraft:flowering_azalea_leaves"
+    }
+   ],
+   "out": {
+    "v": "minecraft:azalea_leaves"
+   }
+  },
+  {
+   "tag": "compass",
+   "in": [
+    {
+     "v": "minecraft:compass"
+    }
+   ],
+   "out": {
+    "v": "minecraft:clock"
+   }
+  },
+  {
+   "tag": "clock",
+   "in": [
+    {
+     "v": "minecraft:clock"
+    }
+   ],
+   "out": {
+    "v": "minecraft:compass"
+   }
+  },
+  {
+   "tag": "charcoal",
+   "in": [
+    {
+     "v": "minecraft:charcoal"
+    }
+   ],
+   "out": {
+    "v": "minecraft:coal"
+   }
+  },
+  {
+   "tag": "coal",
+   "in": [
+    {
+     "v": "minecraft:coal"
+    }
+   ],
+   "out": {
+    "v": "minecraft:charcoal"
+   }
+  },
+  {
+   "tag": "calibrated_sculk_sensor",
+   "in": [
+    {
+     "v": "minecraft:calibrated_sculk_sensor"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sculk_sensor"
+   }
+  },
+  {
+   "tag": "music_disc.13",
+   "in": [
+    {
+     "v": "minecraft:music_disc_13"
+    }
+   ],
+   "out": {
+    "v": "minecraft:music_disc_cat"
+   }
+  },
+  {
+   "tag": "music_disc.cat",
+   "in": [
+    {
+     "v": "minecraft:music_disc_cat"
+    }
+   ],
+   "out": {
+    "v": "minecraft:music_disc_13"
+   }
+  },
+  {
+   "tag": "music_disc.5",
+   "in": [
+    {
+     "v": "minecraft:music_disc_5"
+    }
+   ],
+   "out": {
+    "v": "minecraft:music_disc_relic"
+   }
+  },
+  {
+   "tag": "music_disc.creator",
+   "in": [
+    {
+     "v": "minecraft:music_disc_creator"
+    }
+   ],
+   "out": {
+    "v": "minecraft:music_disc_creator_music_box"
+   }
+  },
+  {
+   "tag": "music_disc.creator_music_box",
+   "in": [
+    {
+     "v": "minecraft:music_disc_creator_music_box"
+    }
+   ],
+   "out": {
+    "v": "minecraft:music_disc_creator"
+   }
+  },
+  {
+   "tag": "iron_ingot",
+   "in": [
+    {
+     "v": "minecraft:iron_ingot"
+    }
+   ],
+   "out": {
+    "s": "hallowed_ingot"
+   }
+  },
+  {
+   "tag": "sand",
+   "in": [
+    {
+     "v": "minecraft:sand"
+    }
+   ],
+   "out": {
+    "v": "minecraft:red_sand"
+   }
+  },
+  {
+   "tag": "sandstone.block",
+   "in": [
+    {
+     "v": "minecraft:sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:red_sandstone"
+   }
+  },
+  {
+   "tag": "sandstone.cut_slab",
+   "in": [
+    {
+     "v": "minecraft:cut_sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cut_red_sandstone_slab"
+   }
+  },
+  {
+   "tag": "sandstone.chiseled",
+   "in": [
+    {
+     "v": "minecraft:chiseled_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chiseled_red_sandstone"
+   }
+  },
+  {
+   "tag": "sandstone.cut",
+   "in": [
+    {
+     "v": "minecraft:cut_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cut_red_sandstone"
+   }
+  },
+  {
+   "tag": "sandstone.slab",
+   "in": [
+    {
+     "v": "minecraft:sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:red_sandstone_slab"
+   }
+  },
+  {
+   "tag": "sandstone.smooth_slab",
+   "in": [
+    {
+     "v": "minecraft:smooth_sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_red_sandstone_slab"
+   }
+  },
+  {
+   "tag": "sandstone.smooth_stairs",
+   "in": [
+    {
+     "v": "minecraft:smooth_sandstone_stairs"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_red_sandstone_stairs"
+   }
+  },
+  {
+   "tag": "sandstone.smooth",
+   "in": [
+    {
+     "v": "minecraft:smooth_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_red_sandstone"
+   }
+  },
+  {
+   "tag": "sandstone.stairs",
+   "in": [
+    {
+     "v": "minecraft:sandstone_stairs"
+    }
+   ],
+   "out": {
+    "v": "minecraft:red_sandstone_stairs"
+   }
+  },
+  {
+   "tag": "sandstone.wall",
+   "in": [
+    {
+     "v": "minecraft:sandstone_wall"
+    }
+   ],
+   "out": {
+    "v": "minecraft:red_sandstone_wall"
+   }
+  },
+  {
+   "tag": "red_sand",
+   "in": [
+    {
+     "v": "minecraft:red_sand"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sand"
+   }
+  },
+  {
+   "tag": "red_sandstone.block",
+   "in": [
+    {
+     "v": "minecraft:red_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sandstone"
+   }
+  },
+  {
+   "tag": "red_sandstone.cut_slab",
+   "in": [
+    {
+     "v": "minecraft:cut_red_sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cut_sandstone_slab"
+   }
+  },
+  {
+   "tag": "red_sandstone.chiseled",
+   "in": [
+    {
+     "v": "minecraft:chiseled_red_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chiseled_sandstone"
+   }
+  },
+  {
+   "tag": "red_sandstone.cut",
+   "in": [
+    {
+     "v": "minecraft:cut_red_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:cut_sandstone"
+   }
+  },
+  {
+   "tag": "red_sandstone.slab",
+   "in": [
+    {
+     "v": "minecraft:red_sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sandstone_slab"
+   }
+  },
+  {
+   "tag": "red_sandstone.smooth_slab",
+   "in": [
+    {
+     "v": "minecraft:smooth_red_sandstone_slab"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_sandstone_slab"
+   }
+  },
+  {
+   "tag": "red_sandstone.smooth_stairs",
+   "in": [
+    {
+     "v": "minecraft:smooth_red_sandstone_stairs"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_sandstone_stairs"
+   }
+  },
+  {
+   "tag": "red_sandstone.smooth",
+   "in": [
+    {
+     "v": "minecraft:smooth_red_sandstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:smooth_sandstone"
+   }
+  },
+  {
+   "tag": "red_sandstone.stairs",
+   "in": [
+    {
+     "v": "minecraft:red_sandstone_stairs"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sandstone_stairs"
+   }
+  },
+  {
+   "tag": "red_sandstone.wall",
+   "in": [
+    {
+     "v": "minecraft:red_sandstone_wall"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sandstone_wall"
+   }
+  },
+  {
+   "tag": "iron_armor.helmet",
+   "in": [
+    {
+     "v": "minecraft:iron_helmet"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chainmail_helmet"
+   }
+  },
+  {
+   "tag": "iron_armor.chestplate",
+   "in": [
+    {
+     "v": "minecraft:iron_chestplate"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chainmail_chestplate"
+   }
+  },
+  {
+   "tag": "iron_armor.leggings",
+   "in": [
+    {
+     "v": "minecraft:iron_leggings"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chainmail_leggings"
+   }
+  },
+  {
+   "tag": "iron_armor.boots",
+   "in": [
+    {
+     "v": "minecraft:iron_boots"
+    }
+   ],
+   "out": {
+    "v": "minecraft:chainmail_boots"
+   }
+  },
+  {
+   "tag": "stone",
+   "in": [
+    {
+     "v": "minecraft:stone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:deepslate"
+   }
+  },
+  {
+   "tag": "deepslate",
+   "in": [
+    {
+     "v": "minecraft:deepslate"
+    }
+   ],
+   "out": {
+    "v": "minecraft:blackstone"
+   }
+  },
+  {
+   "tag": "blackstone",
+   "in": [
+    {
+     "v": "minecraft:blackstone"
+    }
+   ],
+   "out": {
+    "v": "minecraft:stone"
+   }
+  },
+  {
+   "tag": "turtle_scute",
+   "in": [
+    {
+     "v": "minecraft:turtle_scute"
+    }
+   ],
+   "out": {
+    "v": "minecraft:armadillo_scute"
+   }
+  },
+  {
+   "tag": "armadillo_scute",
+   "in": [
+    {
+     "v": "minecraft:armadillo_scute"
+    }
+   ],
+   "out": {
+    "v": "minecraft:turtle_scute"
+   }
+  },
+  {
+   "tag": "sticky_piston",
+   "in": [
+    {
+     "v": "minecraft:sticky_piston"
+    }
+   ],
+   "out": {
+    "v": "minecraft:piston"
+   }
+  },
+  {
+   "tag": "dispenser",
+   "in": [
+    {
+     "v": "minecraft:dispenser"
+    }
+   ],
+   "out": {
+    "v": "minecraft:dropper"
+   }
+  },
+  {
+   "tag": "ominous_trial_key",
+   "in": [
+    {
+     "v": "minecraft:ominous_trial_key"
+    }
+   ],
+   "out": {
+    "v": "minecraft:trial_key"
+   }
+  },
+  {
+   "tag": "gilded_purpur_key",
+   "in": [
+    {
+     "v": "minecraft:ominous_trial_key"
+    }
+   ],
+   "out": {
+    "s": "loot:items/materials/keys/purpur"
+   }
+  },
+  {
+   "tag": "sculk_catalyst",
+   "in": [
+    {
+     "v": "minecraft:sculk_catalyst"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sculk_shrieker"
+   }
+  },
+  {
+   "tag": "sculk_shrieker",
+   "in": [
+    {
+     "v": "minecraft:sculk_shrieker"
+    }
+   ],
+   "out": {
+    "v": "minecraft:sculk_catalyst"
+   }
+  },
+  {
+   "tag": "rotten_flesh",
+   "in": [
+    {
+     "v": "minecraft:rotten_flesh"
+    }
+   ],
+   "out": {
+    "v": "minecraft:feather"
+   }
+  },
+  {
+   "tag": "feather",
+   "in": [
+    {
+     "v": "minecraft:feather"
+    }
+   ],
+   "out": {
+    "v": "minecraft:rotten_flesh"
+   }
+  },
+  {
+   "tag": "fire_charge",
+   "in": [
+    {
+     "v": "minecraft:fire_charge"
+    }
+   ],
+   "out": {
+    "v": "minecraft:wind_charge"
+   }
+  },
+  {
+   "tag": "wind_charge",
+   "in": [
+    {
+     "v": "minecraft:wind_charge"
+    }
+   ],
+   "out": {
+    "v": "minecraft:fire_charge"
+   }
+  },
+  {
+   "tag": "ochre_froglight",
+   "in": [
+    {
+     "v": "minecraft:ochre_froglight"
+    }
+   ],
+   "out": {
+    "v": "minecraft:verdant_froglight"
+   }
+  },
+  {
+   "tag": "verdant_froglight",
+   "in": [
+    {
+     "v": "minecraft:verdant_froglight"
+    }
+   ],
+   "out": {
+    "v": "minecraft:pearlescent_froglight"
+   }
+  },
+  {
+   "tag": "pearlescent_froglight",
+   "in": [
+    {
+     "v": "minecraft:pearlescent_froglight"
+    }
+   ],
+   "out": {
+    "v": "minecraft:ochre_froglight"
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+buildscript {
+    repositories { maven { url = 'https://maven.neoforged.net/releases' } }
+    dependencies { classpath 'net.neoforged:moddev-gradle:2.0.150' }
+    // IDE-only helper plugin lives on the (unreachable) Gradle plugin portal; not needed for CLI builds
+    configurations.classpath { exclude group: 'gradle.plugin.org.jetbrains.gradle.plugin.idea-ext' }
+}
+apply plugin: 'java'
+apply plugin: 'net.neoforged.moddev'
+
+version = ''
+group = 'net.stellarityjei'
+base { archivesName = "stellarity_jei_compat-${mod_version}-neoforge-${minecraft_version}" }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.neoforged.net/releases' }
+    mavenLocal()
+}
+
+neoForge {
+    version = neo_version
+    runs {
+        client { client() }
+    }
+    mods {
+        "${mod_id}" { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    compileOnly files('libs/jei-1.21.1-neoforge-19.76.1.484.jar')
+}
+
+processResources {
+    inputs.property 'version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand(version: mod_version) }
+}

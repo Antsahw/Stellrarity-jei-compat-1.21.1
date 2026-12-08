@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "stellarity_jei_compat"
+version = "${version}"
+displayName = "Stellarity JEI Compat (1.21.1)"
+description = '''
+Unofficial JEI integration for the Stellarity data pack / mod: Cauldron Crafting, Altar of the Accursed and Consecration recipes. Independent implementation.
+'''
+
+[[dependencies.stellarity_jei_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.stellarity_jei_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.stellarity_jei_compat]]
+modId = "jei"
+type = "required"
+versionRange = "[19.0,)"
+ordering = "AFTER"
+side = "CLIENT"
